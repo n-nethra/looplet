@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Looplet",
+    "slug": "Looplet",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/looplet-logo.png",
+    "scheme": "looplet",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash":{
+      "image":"./assets/images/looplet-logo.png",
+      "resizeMode": "cover",
+      "backgroundColor": "#000000"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/looplet-logo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/images/looplet-logo.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/looplet-logo.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
